@@ -2,12 +2,12 @@
 
 ## Recommended Stack
 
-- React Native with Expo.
-- TypeScript.
-- Expo Router for navigation.
-- Zustand or Redux Toolkit for local app state.
-- SQLite or AsyncStorage for early local progress.
-- Lottie or Rive for character animations.
+- SwiftUI.
+- Swift.
+- NavigationStack for early navigation.
+- Observable state for local progress and review sessions.
+- UserDefaults or SwiftData for early local progress.
+- SF Symbols and lightweight SwiftUI illustration placeholders for the prototype.
 
 ## Main Screens
 
@@ -23,25 +23,12 @@
 ## Suggested Source Layout
 
 ```text
-app/
-  (tabs)/
-    episodes.tsx
-    review.tsx
-    memory-palace.tsx
-  episode/[id].tsx
-src/
-  components/
-  content/
-  features/
-    episodes/
-    review/
-    memory-palace/
-    riddles/
-  storage/
-  theme/
-assets/
-  images/
-  animations/
+LumiLingo/
+  LumiLingoApp.swift
+  ContentView.swift
+  Models.swift
+  EpisodeContent.swift
+  Assets.xcassets/
 docs/
 ```
 

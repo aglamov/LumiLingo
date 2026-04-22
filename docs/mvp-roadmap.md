@@ -2,7 +2,7 @@
 
 ## Phase 1: Foundation
 
-- Choose mobile stack.
+- Choose mobile stack: native iOS with SwiftUI.
 - Create app shell with navigation.
 - Define lesson content schema.
 - Build episode reader screen.

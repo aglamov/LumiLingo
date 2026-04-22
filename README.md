@@ -48,10 +48,10 @@ Each episode is a compact lesson:
 - [Content Format](docs/content-format.md)
 - [GitHub Setup](docs/github-setup.md)
 
-## Suggested Tech Direction
+## Tech Direction
 
-Start with React Native and Expo for fast iteration across iOS and Android. Keep lesson content data-driven so writers can add episodes without changing app code.
+Start with a native iOS app built in SwiftUI. Keep lesson content data-driven so writers can add episodes without changing app code.
 
 ## Repository Status
 
-This repository currently contains the product documentation and initial visual direction. App source code can be added after choosing the implementation stack.
+This repository contains product documentation, initial visual direction, and the first native SwiftUI prototype.
