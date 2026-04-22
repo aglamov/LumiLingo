@@ -1,4 +1,4 @@
-# Zorrito: El Bosque Secreto
+# LumiLingo
 
 Mobile app concept for learning everyday Spanish through an animated story about Lumi, a young fox living in a magical forest.
 

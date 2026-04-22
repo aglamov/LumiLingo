@@ -2,6 +2,7 @@
 
 ## Recommended Repository Settings
 
+- Repository name: `LumiLingo`
 - Default branch: `main`
 - Require pull requests before merging once development starts.
 - Enable GitHub Issues.
